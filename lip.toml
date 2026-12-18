@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/VENOM-P2-GM/TrajectoryPreview"
+version = "0.2.0"
+
+[info]
+name = "TrajectoryPreview"
+description = "A standalone projectile trajectory preview module for Minecraft Bedrock on Android."
+tags = ["trajectory", "projectile", "minecraft", "android"]
+logo = "https://raw.githubusercontent.com/VENOM-P2-GM/TrajectoryPreview/refs/heads/main/assets/trajectorypreview.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/TrajectoryPreview.mcmod"]
